@@ -403,6 +403,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [3904-smallest-stable-index-ii](https://github.com/Braj111/DSA-Practice/tree/master/3904-smallest-stable-index-ii) |
 | [3934-smallest-unique-subarray](https://github.com/Braj111/DSA-Practice/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Braj111/DSA-Practice/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/Braj111/DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Braj111/DSA-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
@@ -1491,6 +1492,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [3788-maximum-unique-subarray-sum-after-deletion](https://github.com/Braj111/DSA-Practice/tree/master/3788-maximum-unique-subarray-sum-after-deletion) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Braj111/DSA-Practice/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Braj111/DSA-Practice/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/Braj111/DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Braj111/DSA-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Counting
 |  |
@@ -1895,6 +1897,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [3742-maximum-path-score-in-a-grid](https://github.com/Braj111/DSA-Practice/tree/master/3742-maximum-path-score-in-a-grid) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/Braj111/DSA-Practice/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Braj111/DSA-Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/Braj111/DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Number Theory
 |  |
 | ------- |
