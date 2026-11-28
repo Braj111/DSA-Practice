@@ -403,6 +403,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [3904-smallest-stable-index-ii](https://github.com/Braj111/DSA-Practice/tree/master/3904-smallest-stable-index-ii) |
 | [3934-smallest-unique-subarray](https://github.com/Braj111/DSA-Practice/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Braj111/DSA-Practice/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Braj111/DSA-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -1490,6 +1491,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [3788-maximum-unique-subarray-sum-after-deletion](https://github.com/Braj111/DSA-Practice/tree/master/3788-maximum-unique-subarray-sum-after-deletion) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Braj111/DSA-Practice/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Braj111/DSA-Practice/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Braj111/DSA-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Counting
 |  |
 | ------- |
@@ -1642,6 +1644,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [3647-zero-array-transformation-iii](https://github.com/Braj111/DSA-Practice/tree/master/3647-zero-array-transformation-iii) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/Braj111/DSA-Practice/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 | [3678-design-task-manager](https://github.com/Braj111/DSA-Practice/tree/master/3678-design-task-manager) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Braj111/DSA-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Braj111/DSA-Practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Ordered Set
 |  |
@@ -1755,6 +1758,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [3748-sort-matrix-by-diagonals](https://github.com/Braj111/DSA-Practice/tree/master/3748-sort-matrix-by-diagonals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Braj111/DSA-Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/Braj111/DSA-Practice/tree/master/3886-sum-of-sortable-integers) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Braj111/DSA-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Data Stream
 |  |
 | ------- |
