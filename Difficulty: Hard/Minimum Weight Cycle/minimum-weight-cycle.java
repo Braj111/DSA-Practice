@@ -1,70 +1,62 @@
-//{ Driver Code Starts
-import java.util.*;
-
-public class Main {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        int t = Integer.parseInt(sc.nextLine());
-
-        while (t-- > 0) {
-            int V = Integer.parseInt(sc.nextLine());
-            int E = Integer.parseInt(sc.nextLine());
-
-            List<int[]> edgeList = new ArrayList<>();
-
-            for (int i = 0; i < E; i++) {
-                String[] parts = sc.nextLine().split(" ");
-                int u = Integer.parseInt(parts[0]);
-                int v = Integer.parseInt(parts[1]);
-                int w = Integer.parseInt(parts[2]);
-                edgeList.add(new int[] {u, v, w});
-                edgeList.add(new int[] {v, u, w});
-            }
-
-            int[][] edges = new int[edgeList.size()][3];
-            for (int i = 0; i < edgeList.size(); i++) {
-                edges[i] = edgeList.get(i);
-            }
-
-            Solution obj = new Solution();
-            int res = obj.findMinCycle(V, edges);
-
-            System.out.println(res);
-        }
-
-        sc.close();
-    }
-}
-
-// } Driver Code Ends
-
-
 class Solution {
-     public int findMinCycle(int V, int[][] E) {
-        List<int[]>[] A = new ArrayList[V];
-        for (int i = 0; i < V; i++) A[i] = new ArrayList<>();
-        for (int[] e : E) A[e[0]].add(new int[]{e[1], e[2]});
-        int r = Integer.MAX_VALUE;
-        for (int i = 0; i < V; i++) {
-            int[] D = new int[V], P = new int[V];
-            Arrays.fill(D, (int)1e9);
-            Arrays.fill(P, -1);
-            D[i] = 0;
-            PriorityQueue<int[]> Q = new PriorityQueue<>(Comparator.comparingInt(a -> a[0]));
-            Q.add(new int[]{0, i});
-            while (!Q.isEmpty()) {
-                int[] t = Q.poll(); int d = t[0], u = t[1];
-                for (int[] a : A[u]) {
-                    int v = a[0], w = a[1];
-                    if (D[v] > d + w) {
-                        D[v] = d + w; P[v] = u; Q.add(new int[]{D[v], v});
-                    } else if (P[u] != v && P[v] != u)
-                        r = Math.min(r, D[u] + D[v] + w);
+    static int shortestPath(int V,
+                ArrayList<ArrayList<ArrayList<Integer>>> adj,
+                int src, int dest) {
+
+            int[] dist = new int[V];
+            Arrays.fill(dist, Integer.MAX_VALUE);
+            dist[src] = 0;
+            PriorityQueue<int[]> pq = new PriorityQueue<>(
+                (a, b) -> Integer.compare(a[0], b[0])
+            );
+
+            pq.offer(new int[]{0, src});
+
+            while (!pq.isEmpty()) {
+                int[] top = pq.poll();
+
+                int d = top[0];
+                int u = top[1];
+
+                if (d > dist[u])
+                    continue;
+
+                for (ArrayList<Integer> neighbor : adj.get(u)) {
+                    int v = neighbor.get(0);
+                    int w = neighbor.get(1);
+                    if ((u == src && v == dest) ||
+                        (u == dest && v == src))
+                        continue;
+
+                    if (dist[v] > dist[u] + w) {
+                        dist[v] = dist[u] + w;
+                        pq.offer(new int[]{dist[v], v});
+                    }
                 }
             }
-        }
-        return r == Integer.MAX_VALUE ? -1 : r;
-    }
 
-};
+            return dist[dest];
+        }
+        static int findMinCycle(
+                ArrayList<ArrayList<ArrayList<Integer>>> adj) {
+
+            int V = adj.size();
+            int minCycle = Integer.MAX_VALUE;
+
+            for (int u = 0; u < V; u++) {
+                for (ArrayList<Integer> edge : adj.get(u)) {
+                    int v = edge.get(0);
+                    int w = edge.get(1);
+                    if (u < v) {
+                        int dist = shortestPath(V, adj, u, v);
+
+                        if (dist != Integer.MAX_VALUE)
+                            minCycle = Math.min(minCycle, dist + w);
+                    }
+                }
+            }
+
+            return minCycle;
+        }
+
+}
