@@ -405,6 +405,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Braj111/DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/Braj111/DSA-Practice/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Braj111/DSA-Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Braj111/DSA-Practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Braj111/DSA-Practice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Braj111/DSA-Practice/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Braj111/DSA-Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -2089,6 +2090,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [3741-reschedule-meetings-for-maximum-free-time-ii](https://github.com/Braj111/DSA-Practice/tree/master/3741-reschedule-meetings-for-maximum-free-time-ii) |
 | [3761-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/Braj111/DSA-Practice/tree/master/3761-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3789-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/Braj111/DSA-Practice/tree/master/3789-maximize-subarrays-after-removing-one-conflicting-pair) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Braj111/DSA-Practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/Braj111/DSA-Practice/tree/master/3886-sum-of-sortable-integers) |
 ## Binary Indexed Tree
 |  |
