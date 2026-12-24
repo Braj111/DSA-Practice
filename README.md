@@ -590,6 +590,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [0067-add-binary](https://github.com/Braj111/DSA-Practice/tree/master/0067-add-binary) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Braj111/DSA-Practice/tree/master/0166-fraction-to-recurring-decimal) |
 | [0231-power-of-two](https://github.com/Braj111/DSA-Practice/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Braj111/DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Braj111/DSA-Practice/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Braj111/DSA-Practice/tree/master/0342-power-of-four) |
 | [0368-largest-divisible-subset](https://github.com/Braj111/DSA-Practice/tree/master/0368-largest-divisible-subset) |
@@ -2169,6 +2170,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Braj111/DSA-Practice/tree/master/0319-bulb-switcher) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/Braj111/DSA-Practice/tree/master/2503-longest-subarray-with-maximum-bitwise-and) |
 | [2837-minimum-operations-to-make-the-integer-zero](https://github.com/Braj111/DSA-Practice/tree/master/2837-minimum-operations-to-make-the-integer-zero) |
 | [3462-vowels-game-in-a-string](https://github.com/Braj111/DSA-Practice/tree/master/3462-vowels-game-in-a-string) |
