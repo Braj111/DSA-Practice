@@ -419,6 +419,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Braj111/DSA-Practice/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Braj111/DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Braj111/DSA-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Braj111/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -1179,6 +1180,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/Braj111/DSA-Practice/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3903-smallest-stable-index-i](https://github.com/Braj111/DSA-Practice/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Braj111/DSA-Practice/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Braj111/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
