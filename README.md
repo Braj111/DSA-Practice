@@ -1235,6 +1235,7 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 | [0033-search-in-rotated-sorted-array](https://github.com/Braj111/DSA-Practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Braj111/DSA-Practice/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/Braj111/DSA-Practice/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/Braj111/DSA-Practice/tree/master/0278-first-bad-version) |
 | [0611-valid-triangle-number](https://github.com/Braj111/DSA-Practice/tree/master/0611-valid-triangle-number) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Braj111/DSA-Practice/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0794-swim-in-rising-water](https://github.com/Braj111/DSA-Practice/tree/master/0794-swim-in-rising-water) |
@@ -2353,4 +2354,8 @@ This repository serves as a collection of my solutions to various GeeksforGeeks 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Braj111/DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Braj111/DSA-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
